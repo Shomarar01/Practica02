@@ -1,0 +1,34 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  background-color: #d1e7dd;
+  height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.mapa-contenedor {
+  width: 90%;
+  max-width: 800px;
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+h2 {
+  text-align: center;
+  color: #2d5a27;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+svg {
+  width: 100%;
+  display: block;
+}
